@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+nav{
+    background-color: #3574e6;
+    color: white;
+    height: 55px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+#navbar{
+    display: flex;
+    justify-content:center;
+    
+    font-family: sans-serif;
+}
+button{
+    background-color:#3474e8 ;
+    border: 1px solid #2768dc ;
+    border-radius: 9px;
+    width: 80px;
+    height:40px ;
+    color: white;
+   
+}
+
+button:hover{
+    background-color:rgb(175, 175, 239);
+}
+header{
+    background-color: #0151cc;
+    height: 500px;
+    color: white;
+    display: flex;
+    justify-content:space-around;
+    flex-flow: column wrap;
+    justify-content: center;
+    font-family: sans-serif;
+
+     
+}
+#header3{
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    gap: 25px;
+}
+section{
+  
+    background-color: #a1c3ff;
+    height: 400px;
+    color: white;
+    font-family: sans-serif;
+    font-size:smaller;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    justify-content: center;
+    transform:translateY(-40px) ;
+}
+aside{
+   
+    display:flex;
+    gap: 10px;
+    flex-direction:row ;
+    align-items:center;
+    gap: 20px;
+    transform:translateY(-140px) ;
+}
+.div-4{
+    background-color: #0151cc;
+    border: none ;
+    border-radius: 7px;
+    text-align: center;
+    line-height: 25px;
+    height: 100px;
+    width: 300px;
+}
+aside h1{
+    font-size: large;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    #navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px;
+    }
+
+    section {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    aside {
+        flex-direction: column;
+        gap: 15px;
+       margin-top: 300px;
+    }
+
+    .div-4 {
+        width: 100%;
+    }
+}
+
